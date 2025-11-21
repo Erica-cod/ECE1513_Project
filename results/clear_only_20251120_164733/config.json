@@ -1,0 +1,10 @@
+{
+  "experiment": "stage_1_clear_only",
+  "train_size": 2000,
+  "val_size": 400,
+  "num_epochs": 40,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "train_blur": 0.0,
+  "description": "Train on clear images, test on 4 patterns x 7 blur levels"
+}

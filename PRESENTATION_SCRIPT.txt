@@ -1,0 +1,38 @@
+2-MINUTE PRESENTATION SCRIPT
+Impact of Blur Patterns and Intensities on OCR Recognition
+================================================================================
+
+Good afternoon, everyone. Today I'll share our research on how image blur affects OCR systems—a critical challenge in document digitization, mobile scanning, and historical archive processing.
+
+[THE PROBLEM - 20 seconds]
+When OCR encounters blurred images, accuracy drops significantly. But we don't know: How much blur is too much? Does the spatial distribution of blur matter? And most importantly—how can we build robust models?
+
+[OUR APPROACH - 45 seconds]
+We designed a three-stage experiment using a CNN-Transformer architecture. 
+
+First, we conducted inflection point analysis. We trained a model on six discrete blur levels—from 0.0 to 1.0—and tested it across seven intensities up to 3.0. Results showed accuracy declining from 77% on clear images to 65% on heavily blurred ones, with a critical threshold around blur strength 0.8 to 1.0.
+
+Second, we performed cross-pattern testing. The key question: does our model learn blur patterns or character features? We tested our uniformly-trained model against three unseen spatial distributions: progressive blur, reverse progressive, and random segmented blur.
+
+Third, we analyzed positional dependencies using systematic occlusion experiments to understand which parts of the image matter most.
+
+[KEY FINDINGS - 45 seconds]
+Our most surprising finding: the model generalizes remarkably well across different blur patterns—with only negative 2.5% performance change. This means it learned abstract character features, not blur patterns.
+
+We also discovered that training strategy matters more than architecture. Our mixed-strategy model achieved 73-77% accuracy across various conditions, while single-strategy models catastrophically overfitted, reaching only 6% accuracy. This highlights the critical importance of data diversity.
+
+Additionally, the degradation curve fits well with the Ebbinghaus forgetting curve with R-squared of 0.84, suggesting similar decay patterns between memory and visual information loss.
+
+[IMPACT - 30 seconds]
+These findings have practical implications. For production OCR systems, we recommend mixed-strategy training with diverse blur levels, preprocessing to detect blur intensity, and careful attention to training data diversity rather than complex architectures.
+
+The critical threshold we identified—blur strength around 0.8—provides concrete guidance for image quality requirements in document processing pipelines.
+
+Thank you. I'm happy to take questions.
+
+================================================================================
+ESTIMATED DURATION: 2 minutes
+WORD COUNT: ~300 words
+SPEAKING PACE: ~150 words/minute (moderate, clear pace)
+================================================================================
+

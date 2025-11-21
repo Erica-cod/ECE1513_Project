@@ -1,0 +1,394 @@
+{
+  "uniform": {
+    "Blur_0.0": {
+      "blur_strength": 0.0,
+      "char_accuracy": 0.7865648854961832,
+      "seq_accuracy": 0.714,
+      "edit_distance": 0.812
+    },
+    "Blur_0.2": {
+      "blur_strength": 0.2,
+      "char_accuracy": 0.28776082217377763,
+      "seq_accuracy": 0.068,
+      "edit_distance": 3.944
+    },
+    "Blur_0.4": {
+      "blur_strength": 0.4,
+      "char_accuracy": 0.013975155279503106,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.078
+    },
+    "Blur_0.6": {
+      "blur_strength": 0.6,
+      "char_accuracy": 0.004041032017407522,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.226
+    },
+    "Blur_0.8": {
+      "blur_strength": 0.8,
+      "char_accuracy": 0.004895960832313341,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.35
+    },
+    "Blur_1.0": {
+      "blur_strength": 1.0,
+      "char_accuracy": 0.004604051565377533,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.348
+    },
+    "Blur_1.2": {
+      "blur_strength": 1.2,
+      "char_accuracy": 0.003639672429481347,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.428
+    },
+    "Blur_1.4": {
+      "blur_strength": 1.4,
+      "char_accuracy": 0.0039126181936746,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.004
+    },
+    "Blur_1.6": {
+      "blur_strength": 1.6,
+      "char_accuracy": 0.004150702426564496,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.108
+    },
+    "Blur_1.8": {
+      "blur_strength": 1.8,
+      "char_accuracy": 0.005716004813477738,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.44
+    },
+    "Blur_2.0": {
+      "blur_strength": 2.0,
+      "char_accuracy": 0.00554357868801971,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.32
+    },
+    "Blur_2.2": {
+      "blur_strength": 2.2,
+      "char_accuracy": 0.004033509152963078,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.292
+    },
+    "Blur_2.4": {
+      "blur_strength": 2.4,
+      "char_accuracy": 0.004809137360985873,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.466
+    },
+    "Blur_2.6": {
+      "blur_strength": 2.6,
+      "char_accuracy": 0.003757044458359424,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.262
+    },
+    "Blur_2.8": {
+      "blur_strength": 2.8,
+      "char_accuracy": 0.0030759766225776685,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.352
+    },
+    "Blur_3.0": {
+      "blur_strength": 3.0,
+      "char_accuracy": 0.0036068530207394047,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.448
+    }
+  },
+  "progressive": {
+    "Blur_0.0": {
+      "blur_strength": 0.0,
+      "char_accuracy": 0.831457345971564,
+      "seq_accuracy": 0.762,
+      "edit_distance": 0.626
+    },
+    "Blur_0.2": {
+      "blur_strength": 0.2,
+      "char_accuracy": 0.6206679269061122,
+      "seq_accuracy": 0.588,
+      "edit_distance": 1.374
+    },
+    "Blur_0.4": {
+      "blur_strength": 0.4,
+      "char_accuracy": 0.06710362047440699,
+      "seq_accuracy": 0.012,
+      "edit_distance": 4.534
+    },
+    "Blur_0.6": {
+      "blur_strength": 0.6,
+      "char_accuracy": 0.014889091461561836,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.784
+    },
+    "Blur_0.8": {
+      "blur_strength": 0.8,
+      "char_accuracy": 0.008320493066255779,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.116
+    },
+    "Blur_1.0": {
+      "blur_strength": 1.0,
+      "char_accuracy": 0.00688360450563204,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.116
+    },
+    "Blur_1.2": {
+      "blur_strength": 1.2,
+      "char_accuracy": 0.004316990440949738,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.232
+    },
+    "Blur_1.4": {
+      "blur_strength": 1.4,
+      "char_accuracy": 0.004329004329004329,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.29
+    },
+    "Blur_1.6": {
+      "blur_strength": 1.6,
+      "char_accuracy": 0.00547112462006079,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.392
+    },
+    "Blur_1.8": {
+      "blur_strength": 1.8,
+      "char_accuracy": 0.006660611565243718,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.416
+    },
+    "Blur_2.0": {
+      "blur_strength": 2.0,
+      "char_accuracy": 0.0059375,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.228
+    },
+    "Blur_2.2": {
+      "blur_strength": 2.2,
+      "char_accuracy": 0.005806845965770171,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.354
+    },
+    "Blur_2.4": {
+      "blur_strength": 2.4,
+      "char_accuracy": 0.007671064743786438,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.346
+    },
+    "Blur_2.6": {
+      "blur_strength": 2.6,
+      "char_accuracy": 0.003115264797507788,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.276
+    },
+    "Blur_2.8": {
+      "blur_strength": 2.8,
+      "char_accuracy": 0.003973105134474328,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.374
+    },
+    "Blur_3.0": {
+      "blur_strength": 3.0,
+      "char_accuracy": 0.004570383912248629,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.394
+    }
+  },
+  "reverse_progressive": {
+    "Blur_0.0": {
+      "blur_strength": 0.0,
+      "char_accuracy": 0.7835337650323775,
+      "seq_accuracy": 0.712,
+      "edit_distance": 0.802
+    },
+    "Blur_0.2": {
+      "blur_strength": 0.2,
+      "char_accuracy": 0.807760663507109,
+      "seq_accuracy": 0.69,
+      "edit_distance": 0.83
+    },
+    "Blur_0.4": {
+      "blur_strength": 0.4,
+      "char_accuracy": 0.5915951464930452,
+      "seq_accuracy": 0.14,
+      "edit_distance": 2.568
+    },
+    "Blur_0.6": {
+      "blur_strength": 0.6,
+      "char_accuracy": 0.3537764350453172,
+      "seq_accuracy": 0.006,
+      "edit_distance": 4.094
+    },
+    "Blur_0.8": {
+      "blur_strength": 0.8,
+      "char_accuracy": 0.23164014687882498,
+      "seq_accuracy": 0.0,
+      "edit_distance": 4.846
+    },
+    "Blur_1.0": {
+      "blur_strength": 1.0,
+      "char_accuracy": 0.14123426466073075,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.382
+    },
+    "Blur_1.2": {
+      "blur_strength": 1.2,
+      "char_accuracy": 0.10637645616186389,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.632
+    },
+    "Blur_1.4": {
+      "blur_strength": 1.4,
+      "char_accuracy": 0.08701018204257945,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.72
+    },
+    "Blur_1.6": {
+      "blur_strength": 1.6,
+      "char_accuracy": 0.06375735066542866,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.86
+    },
+    "Blur_1.8": {
+      "blur_strength": 1.8,
+      "char_accuracy": 0.04673475704116373,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.966
+    },
+    "Blur_2.0": {
+      "blur_strength": 2.0,
+      "char_accuracy": 0.034054742202418845,
+      "seq_accuracy": 0.0,
+      "edit_distance": 5.91
+    },
+    "Blur_2.2": {
+      "blur_strength": 2.2,
+      "char_accuracy": 0.029239766081871343,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.148
+    },
+    "Blur_2.4": {
+      "blur_strength": 2.4,
+      "char_accuracy": 0.022620169651272386,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.072
+    },
+    "Blur_2.6": {
+      "blur_strength": 2.6,
+      "char_accuracy": 0.021616541353383457,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.048
+    },
+    "Blur_2.8": {
+      "blur_strength": 2.8,
+      "char_accuracy": 0.024770642201834864,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.192
+    },
+    "Blur_3.0": {
+      "blur_strength": 3.0,
+      "char_accuracy": 0.019230769230769232,
+      "seq_accuracy": 0.0,
+      "edit_distance": 6.132
+    }
+  },
+  "random": {
+    "Blur_0.0": {
+      "blur_strength": 0.0,
+      "char_accuracy": 0.8026734563971992,
+      "seq_accuracy": 0.73,
+      "edit_distance": 0.646
+    },
+    "Blur_0.2": {
+      "blur_strength": 0.2,
+      "char_accuracy": 0.7656534954407295,
+      "seq_accuracy": 0.692,
+      "edit_distance": 0.874
+    },
+    "Blur_0.4": {
+      "blur_strength": 0.4,
+      "char_accuracy": 0.49084807809640024,
+      "seq_accuracy": 0.264,
+      "edit_distance": 2.452
+    },
+    "Blur_0.6": {
+      "blur_strength": 0.6,
+      "char_accuracy": 0.26912526668698566,
+      "seq_accuracy": 0.092,
+      "edit_distance": 3.836
+    },
+    "Blur_0.8": {
+      "blur_strength": 0.8,
+      "char_accuracy": 0.19502205419029617,
+      "seq_accuracy": 0.052,
+      "edit_distance": 4.206
+    },
+    "Blur_1.0": {
+      "blur_strength": 1.0,
+      "char_accuracy": 0.1456599286563615,
+      "seq_accuracy": 0.03,
+      "edit_distance": 4.76
+    },
+    "Blur_1.2": {
+      "blur_strength": 1.2,
+      "char_accuracy": 0.13201219512195123,
+      "seq_accuracy": 0.028,
+      "edit_distance": 4.882
+    },
+    "Blur_1.4": {
+      "blur_strength": 1.4,
+      "char_accuracy": 0.10770688566013897,
+      "seq_accuracy": 0.008,
+      "edit_distance": 4.898
+    },
+    "Blur_1.6": {
+      "blur_strength": 1.6,
+      "char_accuracy": 0.0856962822936358,
+      "seq_accuracy": 0.008,
+      "edit_distance": 5.014
+    },
+    "Blur_1.8": {
+      "blur_strength": 1.8,
+      "char_accuracy": 0.06910569105691057,
+      "seq_accuracy": 0.004,
+      "edit_distance": 5.254
+    },
+    "Blur_2.0": {
+      "blur_strength": 2.0,
+      "char_accuracy": 0.0865533230293663,
+      "seq_accuracy": 0.014,
+      "edit_distance": 5.204
+    },
+    "Blur_2.2": {
+      "blur_strength": 2.2,
+      "char_accuracy": 0.06623931623931624,
+      "seq_accuracy": 0.002,
+      "edit_distance": 5.356
+    },
+    "Blur_2.4": {
+      "blur_strength": 2.4,
+      "char_accuracy": 0.07680101555061886,
+      "seq_accuracy": 0.006,
+      "edit_distance": 5.102
+    },
+    "Blur_2.6": {
+      "blur_strength": 2.6,
+      "char_accuracy": 0.07334360554699537,
+      "seq_accuracy": 0.016,
+      "edit_distance": 5.304
+    },
+    "Blur_2.8": {
+      "blur_strength": 2.8,
+      "char_accuracy": 0.0878463476070529,
+      "seq_accuracy": 0.014,
+      "edit_distance": 5.066
+    },
+    "Blur_3.0": {
+      "blur_strength": 3.0,
+      "char_accuracy": 0.06535552193645991,
+      "seq_accuracy": 0.006,
+      "edit_distance": 5.41
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "trained_pattern": "uniform",
+  "overall_metrics": {
+    "char_accuracy": 0.43034188034188037,
+    "seq_accuracy": 0.281,
+    "edit_distance": 3.276
+  },
+  "by_pattern": {
+    "uniform": {
+      "count": 254,
+      "accuracy": 0.16929133858267717
+    },
+    "progressive": {
+      "count": 236,
+      "accuracy": 0.2838983050847458
+    },
+    "reverse_progressive": {
+      "count": 252,
+      "accuracy": 0.3055555555555556
+    },
+    "random": {
+      "count": 258,
+      "accuracy": 0.29069767441860467
+    }
+  },
+  "by_intensity": {
+    "0.4": {
+      "count": 52,
+      "accuracy": 0.4807692307692308
+    },
+    "0.6": {
+      "count": 71,
+      "accuracy": 0.5211267605633803
+    },
+    "1.6": {
+      "count": 73,
+      "accuracy": 0.1780821917808219
+    },
+    "2.0": {
+      "count": 70,
+      "accuracy": 0.07142857142857142
+    },
+    "0.2": {
+      "count": 52,
+      "accuracy": 0.5769230769230769
+    },
+    "0.8": {
+      "count": 56,
+      "accuracy": 0.44642857142857145
+    },
+    "1.2": {
+      "count": 63,
+      "accuracy": 0.3968253968253968
+    },
+    "0.0": {
+      "count": 69,
+      "accuracy": 0.6666666666666666
+    },
+    "1.8": {
+      "count": 83,
+      "accuracy": 0.18072289156626506
+    },
+    "2.6": {
+      "count": 49,
+      "accuracy": 0.02040816326530612
+    },
+    "2.2": {
+      "count": 60,
+      "accuracy": 0.13333333333333333
+    },
+    "2.4": {
+      "count": 52,
+      "accuracy": 0.038461538461538464
+    },
+    "3.0": {
+      "count": 55,
+      "accuracy": 0.01818181818181818
+    },
+    "1.4": {
+      "count": 63,
+      "accuracy": 0.2698412698412698
+    },
+    "2.8": {
+      "count": 73,
+      "accuracy": 0.0136986301369863
+    },
+    "1.0": {
+      "count": 59,
+      "accuracy": 0.4745762711864407
+    }
+  }
+}

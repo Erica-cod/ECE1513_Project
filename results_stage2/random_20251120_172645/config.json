@@ -1,0 +1,11 @@
+{
+  "experiment": "stage_2_single_pattern",
+  "pattern": "random",
+  "train_size": 2000,
+  "val_size": 400,
+  "num_epochs": 40,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "blur_range": "0.0-3.0 (step 0.2)",
+  "description": "Train on random pattern with diverse blur intensities"
+}

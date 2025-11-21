@@ -1,0 +1,8 @@
+PROJECT ABSTRACT (200 words)
+
+This project investigates the impact of image blur patterns and intensities on OCR recognition accuracy using a CNN-Transformer architecture. We compare four blur degradation methods: (1) Uniform Blur - consistent Gaussian blur across the image, (2) Progressive Blur - gradually decreasing blur from left to right, (3) Reverse Progressive Blur - gradually increasing blur from left to right, and (4) Random Segmented Blur - random blur intensities across image segments.
+
+The study follows a three-stage approach. First, we analyze the accuracy-blur intensity inflection point, revealing performance declining from 79.16% (clear) to 59.61% (extreme blur), with a critical threshold at blur strength 2.0-2.5. Second, cross-pattern testing examines whether models develop spatial distribution dependencies. Results show the mixed-strategy model generalizes well across unseen blur patterns (only -2.54% average performance change), indicating it learns abstract character features rather than specific blur patterns. Third, we propose improvement strategies including mixed-strategy training with diverse blur levels, comprehensive data augmentation, and adaptive preprocessing.
+
+Key findings demonstrate that training strategy diversity is more critical than architectural complexity for blur robustness. Mixed-strategy training achieves 73-79% accuracy across various degradations, while single-strategy models severely overfit (6% accuracy), highlighting the importance of diverse training data for real-world OCR applications.
+

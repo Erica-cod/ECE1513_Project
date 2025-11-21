@@ -1,0 +1,43 @@
+{
+  "patterns": [
+    "uniform",
+    "progressive",
+    "reverse_progressive",
+    "random"
+  ],
+  "pattern_names": {
+    "uniform": "Uniform",
+    "progressive": "Progressive",
+    "reverse_progressive": "Reverse Progressive",
+    "random": "Random"
+  },
+  "overall_results": {
+    "uniform": {
+      "char_accuracy": 0.43034188034188037,
+      "seq_accuracy": 0.281,
+      "edit_distance": 3.276
+    },
+    "progressive": {
+      "char_accuracy": 0.29917582417582417,
+      "seq_accuracy": 0.236,
+      "edit_distance": 4.409
+    },
+    "reverse_progressive": {
+      "char_accuracy": 0.33208656158161903,
+      "seq_accuracy": 0.23,
+      "edit_distance": 4.324
+    },
+    "random": {
+      "char_accuracy": 0.45446401911018214,
+      "seq_accuracy": 0.299,
+      "edit_distance": 3.033
+    }
+  },
+  "statistics": {
+    "mean_accuracy": 0.37901707130237644,
+    "std_accuracy": 0.06500687548603724,
+    "best_pattern": "random",
+    "worst_pattern": "progressive",
+    "gap": 0.15528819493435797
+  }
+}

@@ -1,0 +1,215 @@
+\documentclass[aspectratio=169, 12pt]{beamer}
+
+% Packages
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage{multirow}
+
+% Theme
+\usetheme{Madrid}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+
+% Title Information
+\title{Impact of Image Blur on OCR Recognition}
+\subtitle{An Experimental Study on Pattern and Intensity Effects}
+\author{Your Name}
+\institute{ECE1513 - Introduction to Machine Learning \\ University of Toronto}
+\date{November 2025}
+
+\begin{document}
+
+% ============================================================
+% Slide 1: Title
+% ============================================================
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% ============================================================
+% Slide 2: Background & Setup
+% ============================================================
+\begin{frame}
+\frametitle{Background \& Experimental Setup}
+
+\textbf{Research Question:} 
+
+How do blur patterns and intensities affect OCR accuracy?
+
+\vspace{0.5cm}
+
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+    \textbf{Dataset:}
+    \begin{itemize}
+        \item Synthetic text images
+        \item 39 character classes
+        \item 3000 samples
+    \end{itemize}
+    
+    \vspace{0.3cm}
+    
+    \textbf{Model:}
+    \begin{itemize}
+        \item CNN-Transformer
+        \item 3M parameters
+    \end{itemize}
+\end{column}
+
+\begin{column}{0.48\textwidth}
+    \textbf{4 Blur Patterns:}
+    
+    \vspace{0.2cm}
+    
+    \begin{itemize}
+        \item \textbf{Uniform:} 
+        \begin{tikzpicture}[baseline=-0.5ex, scale=0.8]
+        \foreach \i in {0,...,7}
+          \fill[black!80] (\i*0.18,0) rectangle (\i*0.18+0.16,0.35);
+        \end{tikzpicture}
+        
+        \item \textbf{Progressive:} 
+        \begin{tikzpicture}[baseline=-0.5ex, scale=0.8]
+        \fill[black!90] (0,0) rectangle (0.36,0.35);
+        \fill[black!70] (0.36,0) rectangle (0.72,0.35);
+        \fill[black!50] (0.72,0) rectangle (1.08,0.35);
+        \fill[black!30] (1.08,0) rectangle (1.44,0.35);
+        \end{tikzpicture}
+        (Left blur $\rightarrow$ Right clear)
+        
+        \item \textbf{Reverse:} 
+        \begin{tikzpicture}[baseline=-0.5ex, scale=0.8]
+        \fill[black!30] (0,0) rectangle (0.36,0.35);
+        \fill[black!50] (0.36,0) rectangle (0.72,0.35);
+        \fill[black!70] (0.72,0) rectangle (1.08,0.35);
+        \fill[black!90] (1.08,0) rectangle (1.44,0.35);
+        \end{tikzpicture}
+        (Left clear $\rightarrow$ Right blur)
+        
+        \item \textbf{Random:} 
+        \begin{tikzpicture}[baseline=-0.5ex, scale=0.8]
+        \fill[black!80] (0,0) rectangle (0.36,0.35);
+        \fill[black!30] (0.36,0) rectangle (0.72,0.35);
+        \fill[black!70] (0.72,0) rectangle (1.08,0.35);
+        \fill[black!40] (1.08,0) rectangle (1.44,0.35);
+        \end{tikzpicture}
+        (Random segments)
+    \end{itemize}
+    
+    \vspace{0.3cm}
+    
+    \textbf{16 Blur Intensities:}
+    
+    0.0 to 3.0 (step 0.2)
+\end{column}
+\end{columns}
+
+\end{frame}
+
+% ============================================================
+% Slide 3: Experiment 1 - Clear Images Only
+% ============================================================
+\begin{frame}
+\frametitle{Experiment 1: Training on Clear Images Only}
+
+\textbf{Design:} Train model exclusively on clear images (blur = 0.0), test on all blur patterns and intensities.
+
+\vspace{0.3cm}
+
+\begin{center}
+\includegraphics[width=0.95\textwidth]{results/clear_only_20251120_164234/comprehensive_test_results.png}
+\end{center}
+
+\vspace{0.2cm}
+
+\textbf{Key Findings:}
+\begin{itemize}
+    \item \textbf{Catastrophic failure} at low blur (0.2-0.4): accuracy drops from 80\% to $<$20\%
+    \item \textbf{Reverse Progressive} (clear start) outperforms Progressive (blurred start) by $\sim$15\%
+    \item \textbf{Primacy effect:} Autoregressive decoder critically depends on clear initial tokens
+    \item Training data diversity is essential for robustness
+\end{itemize}
+
+\end{frame}
+
+% ============================================================
+% Slide 4: Experiment 2 - Single Pattern Training
+% ============================================================
+\begin{frame}
+\frametitle{Experiment 2: Training on Single Blur Patterns}
+
+\textbf{Design:} Train 4 models on single patterns (diverse intensities). Test on mixed dataset.
+
+\begin{center}
+\includegraphics[width=0.88\textwidth, height=0.48\textheight, keepaspectratio]{results_stage2/comparison_breakdown.png}
+\end{center}
+
+\vspace{-0.1cm}
+
+\footnotesize
+\textbf{Key Findings:}
+\begin{itemize}
+    \setlength\itemsep{-0.1em}
+    \item Accuracy: 30-45\% (vs. 60-80\% for mixed-pattern training)
+    \item \textbf{Best:} Random (45.5\%), \textbf{Worst:} Progressive (29.9\%), Gap: 15.5\%
+    \item Random's local diversity $\rightarrow$ better generalization
+    \item \textbf{Pattern diversity is crucial for robustness}
+\end{itemize}
+
+\end{frame}
+
+% ============================================================
+% Slide 5: Conclusions & Future Directions
+% ============================================================
+\begin{frame}
+\frametitle{Conclusions \& Future Directions}
+
+\textbf{Key Insights:}
+\begin{itemize}
+    \item \textbf{Data diversity matters most:} Mixed patterns + intensities $\rightarrow$ robust models
+    \item \textbf{Primacy effect:} Autoregressive decoders critically depend on clear initial tokens
+    \item Single-pattern training $\rightarrow$ poor generalization (30-45\% vs. 60-80\%)
+\end{itemize}
+
+\vspace{0.4cm}
+
+\textbf{Practical Strategies to Improve OCR Robustness:}
+
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+    \textbf{1. Mixed Training Strategy}
+    \begin{itemize}
+        \item Train on diverse blur patterns + intensities
+        \item Include clear images (20\%)
+        \item Add noise \& augmentation
+    \end{itemize}
+    \vspace{0.2cm}
+    \textcolor{blue}{$\rightarrow$ Forces model to learn character features, not blur patterns}
+\end{column}
+
+\begin{column}{0.48\textwidth}
+    \textbf{2. Two-Stage Architecture}
+    \begin{itemize}
+        \item \textbf{Stage 1:} Deblurring module (e.g., U-Net)
+        \item \textbf{Stage 2:} OCR recognition
+    \end{itemize}
+    
+    \vspace{0.2cm}
+    
+    {\footnotesize
+    \begin{center}
+    Blurred Image $\xrightarrow{\text{Deblur}}$ Clear Image $\xrightarrow{\text{OCR}}$ Text
+    \end{center}
+    }
+    
+    \vspace{0.1cm}
+    \textcolor{blue}{$\rightarrow$ Separates concerns: deblurring vs. recognition}
+\end{column}
+\end{columns}
+
+\end{frame}
+
+\end{document}
+
